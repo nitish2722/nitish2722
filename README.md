@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full Stack Developer with deep expertise in mobile/web development and Generative AI. Currently leveraging React Native, AWS, and LLM integration to build NEOD_AI, a next-gen learning platform designed to personalize education. Passionate about combining DevOps efficiency with innovative software engineering to make high-quality education accessible and individualised.
+Full Stack Developer with deep expertise in mobile/web development and Generative AI. Currently leveraging React Native, AWS, and LLM integration to build applications.Passionate about combining Cloud,DevOps efficiency with innovative software engineering to make high-quality education accessible and individualised.
 
 
 ## 🌐 Socials:
